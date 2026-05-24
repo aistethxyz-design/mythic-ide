@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+.vite/
+*.log
+.DS_Store
+.env
+.env.local
+*.tsbuildinfo
+
+# Local Mythic workspace sidecars (SQLite index, settings)
+.mythic/
+**/.mythic/
+
+# Personal local workspace (keep demo-workspace for sharing)
+mehul-biography/

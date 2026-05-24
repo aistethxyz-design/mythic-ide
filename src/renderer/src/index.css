@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.writing-mode-main .writing-mode-editor {
+  background: #1a1714;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #30363d; border-radius: 5px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: #484f58; border: 2px solid transparent; background-clip: padding-box; }
+
+/* cmdk overrides */
+[cmdk-root] {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+[cmdk-input] {
+  width: 100%;
+  background: transparent;
+  outline: none;
+  border: none;
+  color: inherit;
+  font-size: 14px;
+}
+[cmdk-item] {
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+[cmdk-item][data-selected="true"] {
+  background: #1c2128;
+}
+[cmdk-group-heading] {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7d8590;
+  padding: 8px 12px 4px;
+}
+
+.mythic-tag-character { color: #c8a2ff; font-weight: 600; }
+.mythic-tag-theme { color: #f0b072; font-weight: 600; }
+.mythic-tag-location { color: #79c0ff; font-weight: 600; }
+.mythic-tag-object { color: #3fb950; font-weight: 600; }
+.mythic-tag-scene { color: #d29922; font-style: italic; }
